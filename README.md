@@ -12,10 +12,10 @@
 **思考与总结**：A 股的反转效应更多存在于中小盘股，而在沪深300这类大盘蓝筹股中，短期动量效应更为显著。同时也证明了，一个不含未来函数、严格清洗极值并扣除交易成本的回测引擎，会诚实地展示因子的弱势。
 
 ## 分层回测净值曲线（1个月反转因子）
-![分层回测](data/layered_nav_reversal.png)
+![分层回测](layered_nav_reversal.png)
 
 ## 多空对冲与交易成本影响
-![多空对冲](data/long_short_nav_reversal.png)
+![多空对冲](long_short_nav_reversal.png)
 
 ## 项目结构
 - `01~06_get_data.py`: 数据获取（包含 AkShare 与 Tushare 中转接口的双重实现）。
